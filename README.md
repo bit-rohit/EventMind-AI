@@ -439,11 +439,11 @@ VITE_SOCKET_URL=
 
 ## Author
 
-Aryan Gupta
+Rohit Singh
 
 MERN Stack Developer | Problem Solver | Software Engineering Enthusiast
 
-GitHub: https://github.com/790aryan
+GitHub: https://github.com/bit-rohit
 
 ---
 
